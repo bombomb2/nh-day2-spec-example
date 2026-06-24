@@ -1,0 +1,19 @@
+# Transient MCP / tooling artifacts
+.playwright-mcp/
+
+# Local, machine-specific Claude settings
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env / secrets
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
